@@ -2,6 +2,7 @@
 
 Une ligne par synchro, la plus récente en haut.
 
+- 2026-11-29 01:08 · rien de neuf · Aucune nouvelle sortie depuis le 24/11 ; seul le Semi de Boulogne (déjà connu, 1h11'36") est reconduit. Les autres sorties de la fenêtre sont des entraînements ou un échauffement.
 - 2026-11-28 01:08 · rien de neuf · Aucune nouvelle sortie. Semi de Boulogne du 15/11 inchangé (1h11'36" officiel, pas de classement dans la description) ; les autres sorties de la fenêtre sont des footings, séances ou l'échauffement d'avant-course.
 - 2026-11-27 01:08 · rien de neuf · Aucune nouvelle sortie. Semi de Boulogne du 15/11 inchangé (1h11'36" officiel, pas de classement dans la description) ; la sortie de 1,2 km juste avant est son échauffement.
 - 2026-11-26 01:08 · 1 activité(s) mise(s) à jour · Aucune nouvelle sortie. Semi de Boulogne du 15/11 reconduit tel quel (1h11'36" officiel, pas de classement dans la description) ; les autres sorties sont des footings ou l'échauffement d'avant-course.
