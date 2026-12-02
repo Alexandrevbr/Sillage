@@ -2,6 +2,7 @@
 
 Une ligne par synchro, la plus récente en haut.
 
+- 2026-12-02 01:08 · 5 activité(s) mise(s) à jour · Aucune nouvelle sortie depuis la veille ; Semi de Boulogne et 10 km du 17e reconduits à l'identique (pas de chrono officiel ni de classement dans la description du 10 km). Échauffement du 15/11 et sorties du 22 et 24/11 non retenues.
 - 2026-12-01 01:08 · 1 activité(s) mise(s) à jour · Aucune nouvelle sortie ; Semi de Boulogne et 10 km du 17e reconduits sans changement (pas de chrono officiel dans la description du 10 km).
 - 2026-11-30 01:08 · 1 activité(s) mise(s) à jour · Aucune nouvelle sortie ; Semi de Boulogne et 10 km du 17e reconduits sans changement (pas de chrono officiel ni classement dans la description du 10 km).
 - 2026-11-29 15:14 · 1 nouvelle(s) activité(s) : 2026-11-29 10k du 17ème ; 1 sortie(s) avec cardio ajoutée(s) ; tours et records de 1 sortie(s) (757/757 complètes) ; segments de 1 sortie(s) (757/757 complètes) ; 1 tracé(s) GPS (746 au total) ; compétition(s) ajoutée(s) : 10 km du 17e (10 km) · Vérification horaire : « 10k du 17ème » du 29 novembre reconnu comme le 10 km du 17e (même épreuve qu'en 2025, dimanche 9 h 30, 10,07 km en 3'25"/km, FC 186). Pas de chrono officiel ni de classement dans la description. La sortie du 24 novembre est un footing.
