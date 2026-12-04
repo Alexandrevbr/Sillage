@@ -2,6 +2,7 @@
 
 Une ligne par synchro, la plus récente en haut.
 
+- 2026-12-04 01:08 · 1 activité(s) mise(s) à jour · Aucune nouvelle sortie. 10 km du 17e (29/11) reconduit, toujours sans chrono officiel ni classement dans la description ; les trois autres sorties de la fenêtre sont des footings.
 - 2026-12-03 01:08 · 1 nouvelle(s) activité(s) : 2026-12-02 Evening Run ; 1 sortie(s) avec cardio ajoutée(s) ; tours et records de 1 sortie(s) (758/758 complètes) ; segments de 1 sortie(s) (758/758 complètes) ; 1 tracé(s) GPS (747 au total) · Une seule nouvelle sortie (footing lent de 7,3 km le 2 décembre), pas une compétition. Semi de Boulogne et 10 km du 17e reconduits sans changement.
 - 2026-12-02 01:08 · 5 activité(s) mise(s) à jour · Aucune nouvelle sortie depuis la veille ; Semi de Boulogne et 10 km du 17e reconduits à l'identique (pas de chrono officiel ni de classement dans la description du 10 km). Échauffement du 15/11 et sorties du 22 et 24/11 non retenues.
 - 2026-12-01 01:08 · 1 activité(s) mise(s) à jour · Aucune nouvelle sortie ; Semi de Boulogne et 10 km du 17e reconduits sans changement (pas de chrono officiel dans la description du 10 km).
