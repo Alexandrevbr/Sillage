@@ -2,6 +2,7 @@
 
 Une ligne par synchro, la plus récente en haut.
 
+- 2026-12-06 15:14 · 3 nouvelle(s) activité(s) : 2026-12-06 Morning Run, 2026-12-06 10k de la Tour Eiffel, 2026-12-06 Morning Run ; 3 sortie(s) avec cardio ajoutée(s) ; tours et records de 3 sortie(s) (762/762 complètes) ; segments de 3 sortie(s) (762/762 complètes) ; 3 tracé(s) GPS (751 au total) ; compétition(s) ajoutée(s) : 10 km de la tour Eiffel (10 km) · Vérification horaire : 10 km de la tour Eiffel du 6 décembre ajouté (titre explicite, chrono officiel 32'55" dans la description) ; les deux Morning Run du même jour sont l'échauffement et le retour au calme.
 - 2026-12-06 01:08 · 1 activité(s) mise(s) à jour · Aucune nouvelle sortie depuis la veille. Seule compétition de la fenêtre : 10 km du 17e (29/11), reconduite sans chrono officiel ni classement (description toujours vide). Les autres sorties sont des footings ou séances, pas des compétitions.
 - 2026-12-05 01:07 · 2 activité(s) mise(s) à jour · Aucune nouvelle sortie dans la fenêtre ; seul le 10 km du 17e (2026-11-29) est une compétition, toujours sans chrono officiel ni classement dans sa description.
 - 2026-12-04 15:13 · 1 nouvelle(s) activité(s) : 2026-12-04 Lunch Run ; 1 sortie(s) avec cardio ajoutée(s) ; tours et records de 1 sortie(s) (759/759 complètes) ; segments de 1 sortie(s) (759/759 complètes) ; 1 tracé(s) GPS (748 au total) · Vérification horaire : 1 nouvelle sortie (Lunch Run du 4 décembre, 10,7 km, vendredi midi, titre générique, distance non standard) : pas une compétition.

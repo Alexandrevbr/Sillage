@@ -42,5 +42,6 @@
 {"id":"20630250256","event":"Semi de Rome","category":"Semi","distance_km":21.0975,"official_s":4386,"place":"47e / 31 000"},
 {"id":"20723077065","event":"Marseille-Cassis","category":"Autre","distance_km":20.0,"official_s":null,"place":null},
 {"id":"20994662283","event":"Semi de Boulogne","category":"Semi","distance_km":21.0975,"official_s":4296,"place":null},
-{"id":"21162507322","event":"10 km du 17e","category":"10 km","distance_km":10,"official_s":null,"place":null}
+{"id":"21162507322","event":"10 km du 17e","category":"10 km","distance_km":10,"official_s":null,"place":null},
+{"id":"21246054539","event":"10 km de la tour Eiffel","category":"10 km","distance_km":10,"official_s":1975,"place":null}
 ]
