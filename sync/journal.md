@@ -2,6 +2,7 @@
 
 Une ligne par synchro, la plus récente en haut.
 
+- 2026-12-10 01:07 · 1 activité(s) mise(s) à jour · Aucune nouvelle sortie ; les deux 10 km de la fenêtre sont reconduits sans changement, les sorties du 6 décembre autour de la course sont un échauffement et un retour au calme.
 - 2026-12-09 01:07 · 1 activité(s) mise(s) à jour · Aucune nouvelle sortie. Les deux compétitions de la fenêtre (10 km du 17e, 10 km de la tour Eiffel) sont inchangées ; les sorties du 6 décembre à 08:35 et 10:05 sont l’échauffement et le retour au calme.
 - 2026-12-08 01:08 · 2 activité(s) mise(s) à jour · Aucune nouvelle sortie. Les deux 10 km de la fenêtre sont reconduits sans changement ; les sorties courtes du 6 décembre sont l'échauffement et le retour au calme du 10 km de la tour Eiffel.
 - 2026-12-07 01:08 · 3 activité(s) mise(s) à jour · Aucune nouvelle sortie. Deux compétitions déjà connues reconduites sans changement (10 km du 17e, 10 km de la tour Eiffel 32'55" officiel) ; les sorties courtes du 6 décembre sont l'échauffement et le retour au calme.
